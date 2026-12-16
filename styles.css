@@ -898,13 +898,6 @@ h1 em {
   overflow: hidden;
 }
 .map-placeholder:before,
-.map-placeholder:after {
-  content: "";
-  position: absolute;
-  width: 150%;
-  height: 1px;
-  background: #fff;
-  transform: rotate(35deg);
 }
 .map-placeholder:after {
   transform: rotate(-28deg);
