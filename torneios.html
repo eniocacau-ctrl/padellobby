@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consulte a programação de jogos e torneios do Padel Lobby.">
+  <title>Torneios | Padel Lobby</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/logo.png" alt="Padel Lobby" width="190" height="64">
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="clube.html">O clube</a>
+      <a href="estrutura.html">Estrutura</a>
+      <a class="active" href="torneios.html">Torneios</a>
+      <a href="contato.html">Contato</a>
+      <a class="btn btn-small btn-yellow reserve-link" href="#">Reservar quadra ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero tournament-hero">
+      <div class="container">
+        <p class="eyebrow">ESPÍRITO DE COMPETIÇÃO</p>
+        <h1>TORNEIOS E<br><em>COMPETIÇÕES.</em></h1>
+        <p>Prepare a dupla, entre em quadra e acompanhe os próximos desafios do Lobby.</p>
+      </div>
+    </section>
+
+    <section class="section tournament-page">
+      <div class="container">
+        <div class="tournament-card">
+          <div class="tournament-card-copy">
+            <p class="eyebrow red">ACOMPANHE A PROGRAMAÇÃO</p>
+            <h2>O próximo jogo<br>começa com <em>informação.</em></h2>
+            <p>Todos os acessos do torneio em um só lugar. Inscreva sua dupla, confira as chaves e acompanhe as atualizações.</p>
+            <p class="small-note">Os links abrem os canais e documentos oficiais do Padel Lobby.</p>
+          </div>
+
+          <div class="tournament-card-art">
+            <span class="art-circle"></span>
+            <span class="art-text">GAME<br>ON<span>.</span></span>
+            <span class="art-label">PADEL LOBBY / COMPETIÇÕES</span>
+          </div>
+        </div>
+
+        <section class="live-tournaments" id="live-tournaments" hidden>
+          <div class="tournament-links-heading">
+            <p class="eyebrow red">AGENDA ATUALIZADA</p>
+            <h2>TORNEIOS <em>DO LOBBY.</em></h2>
+            <p>Informações publicadas pela administração do clube.</p>
+          </div>
+          <div class="live-tournament-grid" id="live-tournament-grid"></div>
+        </section>
+
+        <div class="tournament-links-heading">
+          <p class="eyebrow red">CENTRAL DO TORNEIO</p>
+          <h2>ACESSE <em>AQUI.</em></h2>
+          <p>Escolha o que você precisa e vá direto para o destino.</p>
+        </div>
+
+
+          <a class="tournament-action" data-tournament-link="whatsappGroupUrl" href="#">
+            <span class="tournament-action-number">04</span>
+            <span class="tournament-action-icon">◉</span>
+            <strong>Grupo do WhatsApp</strong>
+            <small>Entre no grupo para receber avisos e atualizações.</small>
+            <b>ENTRAR NO GRUPO <span>↗</span></b>
+          </a>
+
+          <a class="tournament-action tournament-action-wide" data-tournament-link="tsReplayUrl" href="#">
+            <span class="tournament-action-number">05</span>
+            <span class="tournament-action-icon">▶</span>
+            <strong>TS Replay do Padel Lobby</strong>
+            <small>Acesse os replays e conteúdos disponibilizados do torneio.</small>
+            <b>ASSISTIR REPLAYS <span>↗</span></b>
+          </a>
+        </div>
+
+        <p class="config-warning tournament-links-warning" hidden>
+          Algum link ainda não foi configurado. Adicione os endereços oficiais no arquivo <code>config.js</code>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <img class="brand-logo" src="assets/logo.png" alt="Padel Lobby" width="190" height="64">
+          </a>
+          <p class="footer-desc">Seu jogo, seu espaço.<br>Padel é aqui.</p>
+        </div>
+
+        <div>
+          <h4>NAVEGUE</h4>
+          <a href="clube.html">O clube</a>
+          <a href="estrutura.html">Estrutura</a>
+          <a href="torneios.html">Torneios</a>
+          <a href="contato.html">Contato</a>
+        </div>
+
+        <div>
+          <h4>REDES E CONTATO</h4>
+          <a class="whatsapp-link" href="#">WhatsApp ↗</a>
+          <a class="instagram-link" href="#">Instagram ↗</a>
+          <span>Rio Grande · RS</span>
+        </div>
+
+        <div>
+          <h4>VAMOS JOGAR?</h4>
+          <p>Escolha seu horário e venha para a quadra.</p>
+          <a class="footer-reserve reserve-link" href="#">Fazer reserva ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year></span> Padel Lobby.</span>
+        <div>
+          <a href="privacidade.html">Privacidade</a>
+          <a href="cookies.html">Cookies</a>
+          <a href="termos.html">Termos</a>
+          <a href="aviso-legal.html">Aviso legal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-banner" hidden>
+    <div>
+      <strong>Sua privacidade importa.</strong>
+      <p>Cookies opcionais só serão ativados com sua autorização. <a href="cookies.html">Saiba mais</a>.</p>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn btn-outline-dark" data-cookie="reject">Rejeitar opcionais</button>
+      <button class="btn btn-outline-dark" data-cookie="customize">Personalizar</button>
+      <button class="btn btn-red" data-cookie="accept">Aceitar todos</button>
+    </div>
+  </div>
+
+  <dialog class="cookie-dialog"></dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+  <script src="tournaments-public.js"></script>
+</body>
+</html>
